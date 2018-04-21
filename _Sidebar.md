@@ -6,6 +6,7 @@
 ### Server Messages
 
 [S#1 (Authenticated)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%231-(Authenticated))
+
 [S#2 (CreateLobby)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%232-(CreateLobby))
 
 *****
