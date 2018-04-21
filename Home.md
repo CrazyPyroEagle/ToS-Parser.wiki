@@ -31,7 +31,7 @@ When this statement follows a parameter statement with a literal or array type, 
 
 Parameters are formatted similarly to C# variables.
 Each parameter is written with a type, whitespace, then a name.
-The type may be any C# primitive type except `object`, or an array of a legal type.
+The type may be any C# primitive type except `object`, a byte or uint enum, or an array of a legal type.
 The name may be any sequence of alphanumeric characters, dashes or underscores.
 The type may be prefixed by keywords, which must be separated using whitespace, including from the type.
 
