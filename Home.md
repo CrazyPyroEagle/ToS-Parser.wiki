@@ -31,7 +31,7 @@ When this statement follows a parameter statement with a literal or array type, 
 
 Parameters are formatted similarly to C# variables.
 Each parameter is written with a type, whitespace, then a name.
-The type may be any C# primitive type except `object`, an enumeration defined in this wiki, a C# struct defined on the same wiki page, or an array of a legal type.
+The type may be any C# primitive type except `object`, an enumeration defined in this wiki, a struct defined on the same wiki page, or an array of a legal type.
 The name may be any sequence of alphanumeric characters, dashes or underscores.
 The type may be prefixed by keywords, which must be separated using whitespace, including from the type.
 
@@ -46,8 +46,9 @@ If the type is an array, the `literal` keyword must be followed by a number whic
 literal 0x2C GameMode[] gameModes;
 ```
 
-Declaring an array as `literal` additionally requires the array's elements to be written under the rules of the `literal` keyword.
+Declaring an array as `literal` additionally requires the array's elements to be formatted under the rules of the `literal` keyword.
 The `string` type is implicitly literal, and explicitly declaring it is identical to not doing so.
+Declaring a structure as `literal` does not affect the formatting of the structure.
 
 ## Switch Statement
 
@@ -66,3 +67,11 @@ switch (change) {
         break;
 }
 ```
+
+## Structure Statement
+
+Structures are special composite types that behave as one type, making it possible to repeat several values with ease.
+Structures are defined using identical notation to that in C# (using the `struct` keyword).
+Each structure can only be defined once.
+Formatting a structure consists of formatting all the statements in that structure.
+Accessing a value stored inside a structure for use in switch statements can be done using the name of the structure, followed by a `.`, followed by the identifier of the value inside that structure.
