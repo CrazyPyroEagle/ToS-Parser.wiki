@@ -14,7 +14,7 @@
 [S#7 (HostClickedOnCatalog)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%237-(HostClickedOnCatalog))  
 [S#8 (HostClickedOnPossibleRoles)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%238-(HostClickedOnPossibleRoles))  
 [S#9 (HostClickedOnAddButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%239-(HostClickedOnAddButton))  
-[S#10 (HostClickedOnRemoveButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2310-(HostClickedOnRemoveButton))  
+[S#10 (HostClickedOnRemoveButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2310-(HostClickedOnRemove...))  
 [S#11 (HostClickedOnStartButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2311-(HostClickedOnStartButton))  
 [S#12 (CancelStartCooldown)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2312-(CancelStartCooldown))  
 [S#13 (AssignNewHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2313-(AssignNewHost))  
