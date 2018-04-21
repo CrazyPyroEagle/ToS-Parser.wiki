@@ -9,7 +9,9 @@
 [S#2 (CreateLobby)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%232-(CreateLobby))  
 [S#3 (SetHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%233-(SetHost))  
 [S#4 (UserJoinedGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%234-(UserJoinedGame))  
-[S#5 (UserLeftGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%235-(UserLeftGame))
+[S#5 (UserLeftGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%235-(UserLeftGame))  
+[S#6 (ChatBoxMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%236-(ChatBoxMessage))
+
 *****
 ### IDs
 
