@@ -7,7 +7,8 @@
 
 [S#1 (Authenticated)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%231-(Authenticated))  
 [S#2 (CreateLobby)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%232-(CreateLobby))  
-[S#3 (SetHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%233-(SetHost))
+[S#3 (SetHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%233-(SetHost))  
+[S#4 (UserJoinedGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%234-(UserJoinedGame))
 
 *****
 ### IDs
