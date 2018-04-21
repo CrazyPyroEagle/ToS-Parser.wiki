@@ -10,7 +10,20 @@
 [S#3 (SetHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%233-(SetHost))  
 [S#4 (UserJoinedGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%234-(UserJoinedGame))  
 [S#5 (UserLeftGame)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%235-(UserLeftGame))  
-[S#6 (ChatBoxMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%236-(ChatBoxMessage))
+[S#6 (ChatBoxMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%236-(ChatBoxMessage))  
+[S#7 (HostClickedOnCatalog)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%237-(HostClickedOnCatalog))  
+[S#8 (HostClickedOnPossibleRoles)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%238-(HostClickedOnPossibleRoles))  
+[S#9 (HostClickedOnAddButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%239-(HostClickedOnAddButton))  
+[S#10 (HostClickedOnRemoveButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2310-(HostClickedOnRemoveButton))  
+[S#11 (HostClickedOnStartButton)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2311-(HostClickedOnStartButton))  
+[S#12 (CancelStartCooldown)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2312-(CancelStartCooldown))  
+[S#13 (AssignNewHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2313-(AssignNewHost))  
+[S#14 (VotedToRepickHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2314-(VotedToRepickHost))  
+[S#15 (NoLongerHost)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2315-(NoLongerHost))  
+[S#16 (DoNotSpam)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2316-(DoNotSpam))  
+[S#17 (HowManyPlayersAndGames)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2317-(HowManyPlayersAndGames))  
+[S#18 (SystemMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2318-(SystemMessage))  
+[S#19 (StringTableMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2319-(StringTableMessage))
 
 *****
 ### IDs
