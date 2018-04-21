@@ -31,9 +31,11 @@ When this statement follows a parameter statement with a literal or array type, 
 
 Parameters are formatted similarly to C# variables.
 Each parameter is written with a type, whitespace, then a name.
-The type may be any C# primitive type except `object`, a byte or uint enum, or an array of a legal type.
+The type may be any C# primitive type except `object`, an enumeration defined in this wiki, or an array of a legal type.
 The name may be any sequence of alphanumeric characters, dashes or underscores.
 The type may be prefixed by keywords, which must be separated using whitespace, including from the type.
+
+In situations where the parameter has a numerical type (numerical primitive type, `bool` type, any enumeration type, or an array of a numerical type), the value is incremented by 1 over the network. This is because 0x00 signals the end of the message.
 
 ### Literal Keyword
 
@@ -46,3 +48,21 @@ literal 0x2C GameMode[] gameModes;
 
 Declaring an array as `literal` additionally requires the array's elements to be written under the rules of the `literal` keyword.
 The `string` type is implicitly literal, and explicitly declaring it is identical to not doing so.
+
+## Switch Statement
+
+Message parameters may sometimes be formatted in different ways for the same message.
+This is done using notation identical to the C# "switch" statement, except that the notation can be used on all valid non-array types.
+Inside switches, special control statements "break" and "goto case" can be used and function identically to those in C#, e.g.
+
+```
+bool change;
+switch (change) {
+    case true:
+        Player old;
+        goto case false;
+    case false:
+        Player new;
+        break;
+}
+```
