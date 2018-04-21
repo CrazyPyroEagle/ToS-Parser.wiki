@@ -38,7 +38,7 @@ The type may be prefixed by keywords, which must be separated using whitespace, 
 ### Literal Keyword
 
 The `literal` keyword indicates that the value must be formatted in UTF-8 plaintext instead of using its default format.
-If the type is an array, the `literal` keyword must be followed by a number which represents the character separating the elements of the array, between which whitespace may be inserted, e.g.
+If the type is an array, the `literal` keyword must be followed by a number which represents the character separating the elements of the array. In the documentation, whitespace may separate these, e.g.
 
 ```
 literal 0x2C GameMode[] gameModes;
