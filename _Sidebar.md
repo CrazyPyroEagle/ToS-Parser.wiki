@@ -15,4 +15,5 @@
 *****
 ### IDs
 
-[Game Mode IDs](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/Game-Mode-IDs)
+[Game Mode IDs](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/Game-Mode-IDs)  
+[Player IDs](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/Player-IDs)
