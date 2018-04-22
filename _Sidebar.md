@@ -23,7 +23,9 @@
 [S#16 (DoNotSpam)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2316-(DoNotSpam))  
 [S#17 (HowManyPlayersAndGames)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2317-(HowManyPlayersAndGames))  
 [S#18 (SystemMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2318-(SystemMessage))  
-[S#19 (StringTableMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2319-(StringTableMessage))
+[S#19 (StringTableMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2319-(StringTableMessage))  
+[S#20 (FriendList)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2320-(FriendList))  
+[S#21 (FriendRequestNotifications)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/S%2321-(FriendRequestNotifications))
 
 *****
 ### IDs
