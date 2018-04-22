@@ -11,7 +11,7 @@ literal 0x2A Friend[] friends;
 struct Friend {
     string username;
     0x2C;
-    literal uint friendID;
+    literal uint userID;
     0x2C;
     OnlineStatus status;
     0x2C;
@@ -21,7 +21,7 @@ struct Friend {
 
 `username` is the username of this friend.
 
-`friendID` is the unique identifier of this friend.
+`userID` is the unique identifier of this friend.
 
 `status` is the online status of this friend.
 
