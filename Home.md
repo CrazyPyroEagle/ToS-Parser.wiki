@@ -2,6 +2,8 @@
 
 Welcome to the ToS Parser wiki. This wiki aims to document the protocol used by the game.
 
+This is currently a WIP. Due to the lack of demand for this information, it will not be updated very frequently. If there is information you need not currently documented in the wiki, please [create an issue](https://github.com/CrazyPyroEagle/ToS-Parser/issues/new).
+
 # Network Message Format
 
 The data streams exchanged by the client and server can be partitioned into null-terminated messages.
