@@ -1,6 +1,7 @@
 ### Client Messages
 
 [C#3 (SendChatBoxMessage)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/C%233-(SendChatBoxMessage))
+[C#76 (CauldronComplete)](https://github.com/CrazyPyroEagle/ToS-Parser/wiki/C%2376-(CauldronComplete))
 
 *****
 ### Server Messages
